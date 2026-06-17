@@ -1,6 +1,6 @@
 # EduEval — Automated Exam Marking System
 
-AI-powered exam marking: upload question papers + handwritten answer sheets → get marks and feedback automatically.
+AI powered exam marking : upload question papers + handwritten answer sheets → get marks and feedback automatically.
 
 ---
 
